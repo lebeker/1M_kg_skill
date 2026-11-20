@@ -2353,13 +2353,24 @@ def main() -> int:
         # say about a graph that is about to be handed to someone else.
         if not facts and app:
             facts = app_facts(app)
+        # Naming an app nobody knows is a typo or a missing install, never a valid document.
+        if chosen and not facts and not (assets_dir() / f"{chosen}.html").exists():
+            print(f"error: no app '{chosen}' — not in the catalogue (scripts/apps.json) and not "
+                  f"installed as assets/{chosen}.html\n"
+                  f"       try: kg.py suggest \"<what you want to look at>\"", file=sys.stderr)
+            return 2
 
         meta = {"title": a.title, "schema": SCHEMA, "limits": dict(DEFAULT_LIMITS)}
         if a.intent:
             meta["intent"] = a.intent
         if app:
             meta["app"] = app
-            url = facts.get("url") or default_app_url()
+            # An app's own url wins. Falling back to the built-in viewer's url is only right
+            # when the app IS the built-in viewer: pointing a health graph at the science
+            # viewer is a document that lies about how to render itself.
+            url = facts.get("url")
+            if not url and app == "viewer":
+                url = default_app_url()
             if url:
                 meta["app_url"] = url
         # The slots exist on every graph from the start: a document that can say what it

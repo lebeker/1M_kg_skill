@@ -82,6 +82,88 @@
         "company": 6
       },
       "level_note": "where a kind sits on the fold axis when a node of that kind carries no `level` of its own. Whole numbers: the axis is one coordinate, and a node may stand anywhere between them — a sub-concept at 2.2, a satellite paper at 3.4, a researcher who matters more than the paper at 3.6. The document always wins."
+    },
+    {
+      "id": "health-viewer",
+      "title": "Health map",
+      "purpose": "Turn a person's medical history into a map that answers three questions on any date: what is going on, how bad is it, and what happens next. Every number carries its source; anything generated is marked as unconfirmed.",
+      "keywords": [
+        "health",
+        "health map",
+        "medical",
+        "medicine",
+        "my health",
+        "my results",
+        "my labs",
+        "my analyses",
+        "blood test",
+        "blood tests",
+        "lab results",
+        "lab values",
+        "cholesterol",
+        "ldl",
+        "hdl",
+        "glucose",
+        "hba1c",
+        "tsh",
+        "thyroid",
+        "blood pressure",
+        "diagnosis",
+        "diagnoses",
+        "condition",
+        "conditions",
+        "symptoms",
+        "doctor",
+        "doctors",
+        "hospital",
+        "clinic",
+        "prescription",
+        "medication",
+        "medications",
+        "statin",
+        "treatment",
+        "patient",
+        "patients",
+        "medical history",
+        "health record",
+        "prognosis",
+        "life expectancy",
+        "risk score",
+        "score2",
+        "checkup",
+        "screening"
+      ],
+      "repo": "https://github.com/lebeker/1M_kg_health_webapp",
+      "url": null,
+      "manifest_url": "https://raw.githubusercontent.com/lebeker/1M_kg_health_webapp/main/app.json",
+      "requires": {
+        "skills": [
+          "kg"
+        ],
+        "plugins": [],
+        "tools": []
+      },
+      "recommends": {
+        "tools": [
+          "pubmed",
+          "a web-search tool"
+        ]
+      },
+      "tool_notes": {
+        "pubmed": "the only free source of the numbers behind a prognosis: hazard ratios with a confidence interval, so a prediction cites something instead of guessing",
+        "a web-search tool": "guidelines (ESC, USPSTF) live in PDFs on society sites, not in an index — a search finds the document, nothing else will"
+      },
+      "levels": {
+        "source": 0,
+        "observation": 1,
+        "encounter": 1,
+        "medication": 2,
+        "condition": 2,
+        "prediction": 3,
+        "summary": 3
+      },
+      "level_note": "where a kind sits on the fold axis when a node of that kind carries no `level` of its own. Sources at the bottom, then what was measured and attended, then what it means, then what we expect. The document always wins.",
+      "status": "template not shipped yet: app.json is final, the HTML build is tasks T11 and T26 in docs/PLAN-health-2026-11-12.md"
     }
   ]
 }
