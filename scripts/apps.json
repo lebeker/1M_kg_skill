@@ -134,7 +134,7 @@
         "screening"
       ],
       "repo": "https://github.com/lebeker/1M_kg_health_webapp",
-      "url": null,
+      "url": "https://github.com/lebeker/1M_kg_health_webapp/releases/download/health-viewer-demo-v1/health-viewer-demo.html",
       "manifest_url": "https://raw.githubusercontent.com/lebeker/1M_kg_health_webapp/main/app.json",
       "requires": {
         "skills": [
@@ -163,7 +163,7 @@
         "summary": 3
       },
       "level_note": "where a kind sits on the fold axis when a node of that kind carries no `level` of its own. Sources at the bottom, then what was measured and attended, then what it means, then what we expect. The document always wins.",
-      "status": "template not shipped yet: app.json is final, the HTML build is tasks T11 and T26 in docs/PLAN-health-2026-11-12.md"
+      "status": "shipped as a demo: one single-file HTML (21 MB, offline, no network) carrying the template, the library, the anatomy and an invented twenty-year case — open it and read it. The contract for a document the skill writes is app.json; the same viewer with the reader's document in its #kg-graph slot is what a graph renders into."
     }
   ]
 }

@@ -10,7 +10,8 @@ The picture is the point. A JSON dump of the same facts tells you far less.
 
 ## Showcase
 
-Two worked cases, end to end, at **<https://lebeker.github.io/1M_kg_sciense-kg_webapp/>**
+Two worked cases, end to end, at **<https://lebeker.github.io/1M_kg_sciense-kg_webapp/>**, and a
+health case of its own at **<https://lebeker.github.io/1M_kg_health_webapp/>**.
 
 1. **A drug overview** — [Lynkuet and the neurokinin antagonist
    class](https://lebeker.github.io/1M_kg_sciense-kg_webapp/lynkuet/): one article, 35 nodes, 24
@@ -21,6 +22,13 @@ Two worked cases, end to end, at **<https://lebeker.github.io/1M_kg_sciense-kg_w
    categories, 1,563 works, and a report whose every claim links to a node. The [brief and its
    queries](https://lebeker.github.io/1M_kg_sciense-kg_webapp/catmap/prompt.md) are published with
    it, and the report ends by pricing its own four gaps instead of hedging.
+
+3. **A medical history** — [Health map](https://lebeker.github.io/1M_kg_health_webapp/): twenty
+   years of one invented patient, 80 nodes and 87 edges, from a 2006 check-up to a 2026 cardiology
+   note. A date you can stand on, a forecast that is a survival curve with its basis on screen, and
+   a graph of the same document in 3D. The demo is also one file:
+   [`health-viewer-demo.html`](https://github.com/lebeker/1M_kg_health_webapp/releases/download/health-viewer-demo-v1/health-viewer-demo.html)
+   opens from the file system, offline, and `kg.py fetch-app health-viewer` installs exactly that.
 
 Plus [what every button does](https://lebeker.github.io/1M_kg_sciense-kg_webapp/how-to/): folding,
 the legend, the node panel, limits — with a live map to try it on.

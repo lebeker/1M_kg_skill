@@ -32,7 +32,9 @@ each with the prompt that started it, the document, and the page it renders into
 overview is the small one (<https://lebeker.github.io/1M_kg_sciense-kg_webapp/lynkuet/>); the field
 survey is the shape this skill is for
 (<https://lebeker.github.io/1M_kg_sciense-kg_webapp/catmap/>): 110 shelves, 1,563 works, and a
-report that ends by pricing its own gaps.
+report that ends by pricing its own gaps. A third case shows a *person's* file rather than a
+literature: <https://lebeker.github.io/1M_kg_health_webapp/> — twenty years of one invented patient,
+a forecast with its basis on screen, and the same document as a 3D graph.
 <https://lebeker.github.io/1M_kg_sciense-kg_webapp/how-to/> explains every control.
 
 **This skill is self-contained.** It has no dependencies on any other project, and its
